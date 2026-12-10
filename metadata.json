@@ -1,0 +1,6 @@
+{
+  "name": "vse-luxe-money",
+  "description": "Luxury private wealth, income, expense, and budget tracker PWA by VSE DEVELOPER.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
