@@ -20,7 +20,7 @@ export const SplashScreen: React.FC<{onSkip: () => void}> = ({onSkip}) => {
       >
         <div className="w-20 h-20 rounded-3xl p-0.5 bg-gradient-to-br from-[#F3D574]/70 via-[#D4AF37]/30 to-transparent shadow-2xl shadow-[#D4AF37]/20">
           <img
-            src="/icon.svg"
+            src={`${import.meta.env.BASE_URL}icon.svg`}
             alt="VSE LUXE MONEY"
             className="w-full h-full rounded-[22px]"
           />

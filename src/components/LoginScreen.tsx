@@ -110,7 +110,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
         {/* Brand Lockup */}
         <div className="flex flex-col items-center text-center">
           <img
-            src="/icon.svg"
+            src={`${import.meta.env.BASE_URL}icon.svg`}
             alt="VSE LUXE MONEY"
             className="w-14 h-14 rounded-2xl shadow-lg shadow-[#D4AF37]/15"
           />

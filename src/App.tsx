@@ -119,7 +119,7 @@ const AppShell: React.FC = () => {
           {/* Brand */}
           <div className="flex items-center gap-3 px-2">
             <img
-              src="/icon.svg"
+              src={`${import.meta.env.BASE_URL}icon.svg`}
               alt="VSE LUXE MONEY"
               className="w-9 h-9 rounded-xl shrink-0"
             />
@@ -185,7 +185,7 @@ const AppShell: React.FC = () => {
       {/* Mobile Compact Top Header */}
       <header className="lg:hidden sticky top-0 z-30 h-13 px-4 flex items-center justify-between gap-3 bg-[#F6F5F1]/90 dark:bg-[#09090C]/90 backdrop-blur-xl border-b border-neutral-200/70 dark:border-white/[0.07]">
         <div className="flex items-center gap-2.5 min-w-0">
-          <img src="/icon.svg" alt="VSE LUXE MONEY" className="w-7 h-7 rounded-lg shrink-0" />
+          <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="VSE LUXE MONEY" className="w-7 h-7 rounded-lg shrink-0" />
           <span className="font-display text-sm font-semibold text-neutral-900 dark:text-[#F4F1EA] whitespace-nowrap truncate">
             {t.appName}
           </span>
